@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/shubham-kumar367/DSA-/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shubham-kumar367/DSA-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/shubham-kumar367/DSA-/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/shubham-kumar367/DSA-/tree/master/1201-ugly-number-iii) |
@@ -522,4 +523,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham-kumar367/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/shubham-kumar367/DSA-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
