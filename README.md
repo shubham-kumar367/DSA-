@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0319-bulb-switcher](https://github.com/shubham-kumar367/DSA-/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shubham-kumar367/DSA-/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/shubham-kumar367/DSA-/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/shubham-kumar367/DSA-/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/shubham-kumar367/DSA-/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shubham-kumar367/DSA-/tree/master/1352-product-of-the-last-k-numbers) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/shubham-kumar367/DSA-/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shubham-kumar367/DSA-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shubham-kumar367/DSA-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/shubham-kumar367/DSA-/tree/master/1254-number-of-closed-islands) |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/shubham-kumar367/DSA-/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/shubham-kumar367/DSA-/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/shubham-kumar367/DSA-/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shubham-kumar367/DSA-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shubham-kumar367/DSA-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -386,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/shubham-kumar367/DSA-/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shubham-kumar367/DSA-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/shubham-kumar367/DSA-/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shubham-kumar367/DSA-/tree/master/3841-palindromic-path-queries-in-a-tree) |
